@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why I Build an Unusual Mix of Software | TheSoftMax Blog</title>
+  <meta name="description" content="How growing up on the internet and studying Computer Engineering and Data Science led Vivek Kumar to build everything from puzzle games to utility tools.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1590412946822932" crossorigin="anonymous"></script>
+  <script async src="https://fundingchoicesmessages.google.com/i/pub-1590412946822932?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+  <link rel="canonical" href="https://thesoftmax.com/blog/unusual-mix-of-software.html">
+  <!-- Anti-FOUC Theme Preload -->
+  <script>
+    (function() {
+      try {
+        var m = document.cookie.match(/(?:^|;\s*)thesoftmax_theme=([^;]+)/);
+        var t = m ? decodeURIComponent(m[1]) : (localStorage.getItem('thesoftmax_theme') || localStorage.getItem('theme'));
+        if (t === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch(e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+      <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <div class="nav-logo-badge">
+          <img src="../assets/favicon.png" alt="TheSoftMax Logo" class="nav-logo-img">
+        </div>
+        <span class="nav-logo-text">The<span>SoftMax</span></span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../software.html">Software</a></li>
+          <li><a href="./" class="active">Blog</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <svg class="theme-icon-light hidden" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          <svg class="theme-icon-dark hidden" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="nav-mobile" id="navMobile">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../software.html">Software</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../terms.html">Terms of Service</a>
+    <a href="../privacy.html">Privacy Policy</a>
+  </div>
+
+  <div class="page-wrapper">
+    <article class="section" style="padding-top:120px;">
+      <div class="container" style="max-width:780px;">
+        <a href="./" style="color:var(--text-muted);text-decoration:none;font-size:0.9rem;">&larr; Back to Blog</a>
+        <h1 style="margin-top:16px;margin-bottom:14px;">Why I Build an Unusual Mix of Software (From Block Puzzles to Ballistic Simulators)</h1>
+        <div style="color:var(--text-muted);font-size:0.88rem;margin-bottom:32px;">By Vivek Kumar &bull; TheSoftMax Studio</div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;font-size:1.05rem;line-height:1.85;color:var(--text-secondary);">
+          <p>When people look at the software catalog on TheSoftMax for the first time, they often notice an unusual combination. On one side, there is a calm 8x8 block puzzle game. Right next to it are Android utilities for extracting APK files or testing phone hardware sensors, browser tools for resizing images and formatting JSON, and even a geodesic missile trajectory simulator.</p>
+          <p>From the outside, it might look random. In reality, all of these projects come from the exact same place: growing up on the internet and using hundreds of websites, apps, and utilities over the years.</p>
+
+          <h2 style="font-size:1.35rem;color:var(--text-primary);margin-top:12px;">Solving Everyday Frustrations</h2>
+          <p>Like anyone who spends a lot of time online, I found plenty of software I genuinely liked&mdash;and just as many tools that frustrated me. A simple image compressor would force me to upload my photo to a server and wait in a queue. A notepad site would clutter the screen with popups. An Android utility would ask for unnecessary permissions or hide basic features behind a subscription.</p>
+          <p>After completing my studies in Computer Engineering and Data Science, I decided to stop complaining about those experiences and start building my own versions. My goal was straightforward: take everyday problems and build the cleanest, simplest version of the tool I would actually want to use myself, with minimal ads and zero clutter.</p>
+
+          <h2 style="font-size:1.35rem;color:var(--text-primary);margin-top:12px;">Learning Through Building</h2>
+          <p>Because I keep exploring the internet and noticing different problems, my projects naturally span different categories. Sometimes I am curious about physics and geodesic math, which leads to a trajectory simulator. Other times I need to resize a document photo or inspect an Android device's sensors without installing spyware, which leads to a focused utility.</p>
+          <p>When I was studying Computer Engineering and Data Science, I realized that the best way to actually understand a concept&mdash;whether it is binary-search JPEG compression in HTML5 Canvas, JSON syntax repair, or 60 FPS Jetpack Compose animations&mdash;is to build a working tool around it. Reading theory only takes you so far. Once you have to handle edge cases for real users on different phones and browsers, you learn what actually matters.</p>
+
+          <h2 style="font-size:1.35rem;color:var(--text-primary);margin-top:12px;">Freedom as an Independent Studio</h2>
+          <p>Most large software companies only build products that fit a strict business spreadsheet. As an independent developer, I have the freedom to build a relaxing 8x8 block puzzle one month and a hardware diagnostic app the next, as long as each one is genuinely useful and clean.</p>
+          <p>Every tool on TheSoftMax shares the same foundation: fast loading, no forced accounts, clear controls, and respect for your device. Whether someone visits for a game, a PDF utility, or a simulation, they should get the same calm, distraction-free experience.</p>
+          <p>Looking back, the thread connecting all of these projects is curiosity combined with impatience. Whenever I encounter a problem on the web or on my phone, I don't ask whether it fits a corporate roadmap&mdash;I ask whether I can build a cleaner, faster version that respects the person using it. That mindset keeps every project grounded in real-world utility, no matter how different the subject matter looks on the surface.</p>
+          <p>Over time, building across different domains has also made me a better engineer. Lessons from optimizing touch physics in a puzzle game carry over to making web interfaces feel snappy. Discipline from structuring client-side data tools carries over to keeping Android apps lean and predictable. Everything feeds into the same goal: software that simply works.</p>
+          <p>Studying Computer Engineering and Data Science also taught me to appreciate how different areas of software overlap. Whether I am tuning a physics loop, structuring a client-side parser, or designing a clean Android settings screen, the core habit is the same: understand the problem deeply, remove unnecessary steps, and test until it feels effortless.</p>
+          <p>Growing up exploring free software and quirky web experiments on the internet taught me that the best tools are often built by people who just wanted to scratch their own itch. That is still how TheSoftMax works today: if a problem is interesting and a clean tool can solve it, it belongs in the catalog.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+    <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="nav-logo">
+          <div class="nav-logo-badge">
+            <img src="../assets/favicon.png" alt="TheSoftMax Logo" class="nav-logo-img">
+          </div>
+          <span class="nav-logo-text">The<span>SoftMax</span></span>
+        </a>
+        <p>&copy; <span id="year">2026</span> TheSoftMax. All rights reserved.</p>
+        <div class="made-in-india">Made with <span class="heart">&#10084;</span> in India</div>
+      </div>
+
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="../software.html">All Software</a></li>
+            <li><a href="https://apk-extract.thesoftmax.com/" target="_blank" rel="noopener noreferrer">APK Extractor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="./">Blog</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="mailto:contact@thesoftmax.com">Email Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <ul>
+            <li><a href="../terms.html">Terms of Service</a></li>
+            <li><a href="../privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

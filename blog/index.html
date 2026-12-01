@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog &amp; Engineering Notes | TheSoftMax</title>
+  <meta name="description" content="First-person essays by Vivek Kumar on software minimalism, indie Android and web development, AI tools, and ethical ad-supported monetization.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog &amp; Engineering Notes | TheSoftMax">
+  <meta property="og:description" content="First-person essays by Vivek Kumar on software minimalism, indie Android and web development, AI tools, and ethical ad-supported monetization.">
+  <meta property="og:url" content="https://thesoftmax.com/blog/">
+  <meta property="og:image" content="https://thesoftmax.com/assets/images/favicon512.png">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1590412946822932" crossorigin="anonymous"></script>
+  <script async src="https://fundingchoicesmessages.google.com/i/pub-1590412946822932?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+  <link rel="canonical" href="https://thesoftmax.com/blog/">
+  <!-- Anti-FOUC Theme Preload -->
+  <script>
+    (function() {
+      try {
+        var m = document.cookie.match(/(?:^|;\s*)thesoftmax_theme=([^;]+)/);
+        var t = m ? decodeURIComponent(m[1]) : (localStorage.getItem('thesoftmax_theme') || localStorage.getItem('theme'));
+        if (t === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch(e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+      <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <div class="nav-logo-badge">
+          <img src="../assets/favicon.png" alt="TheSoftMax Logo" class="nav-logo-img">
+        </div>
+        <span class="nav-logo-text">The<span>SoftMax</span></span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../software.html">Software</a></li>
+          <li><a href="./" class="active">Blog</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <svg class="theme-icon-light hidden" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          <svg class="theme-icon-dark hidden" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="nav-mobile" id="navMobile">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../software.html">Software</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../terms.html">Terms of Service</a>
+    <a href="../privacy.html">Privacy Policy</a>
+  </div>
+
+  <div class="page-wrapper">
+    <section class="section" style="padding-top:120px;">
+      <div class="container" style="max-width:920px;">
+        <div style="text-align:center;margin-bottom:48px;">
+          <div class="section-label"><i class="fas fa-pen-nib"></i> Studio Notes</div>
+          <h1>Engineering <span class="gradient-text">Essays &amp; Notes</span></h1>
+          <p style="max-width:600px;margin:16px auto 0;color:var(--text-secondary);">Honest notes by Vivek Kumar on building lightweight Android apps, client-side web utilities, working with AI, and keeping free software usable without paywalls.</p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <a href="unusual-mix-of-software.html" class="card" style="padding:26px 28px;text-decoration:none;display:block;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Philosophy &bull; 5 min read</div>
+            <h2 style="font-size:1.3rem;margin-bottom:10px;color:var(--text-primary);">Why I Build an Unusual Mix of Software (From Block Puzzles to Ballistic Simulators)</h2>
+            <p style="color:var(--text-secondary);line-height:1.7;">How growing up on the internet, studying Computer Engineering and Data Science, and getting frustrated with bloated tools led me to build everything from puzzle games to utility apps.</p>
+          </a>
+
+          <a href="minimalism-in-software.html" class="card" style="padding:26px 28px;text-decoration:none;display:block;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Design &amp; UX &bull; 5 min read</div>
+            <h2 style="font-size:1.3rem;margin-bottom:10px;color:var(--text-primary);">Minimalism in Software: Why I Refuse to Add Logins, Popups, or Bloat</h2>
+            <p style="color:var(--text-secondary);line-height:1.7;">I only ship software I would personally use. Here is why dark mode is my default, why I still respect light-theme users, and why simple tools should never demand an account.</p>
+          </a>
+
+          <a href="ai-as-an-indie-developer.html" class="card" style="padding:26px 28px;text-decoration:none;display:block;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">AI &amp; Engineering &bull; 5 min read</div>
+            <h2 style="font-size:1.3rem;margin-bottom:10px;color:var(--text-primary);">My Honest Experience Using AI as an Indie Developer</h2>
+            <p style="color:var(--text-secondary);line-height:1.7;">AI lowers the cost of building software and helps shape ideas faster, but the core idea, taste, and problem-solving still have to come from a real person.</p>
+          </a>
+
+          <a href="monetizing-free-tools-with-ads.html" class="card" style="padding:26px 28px;text-decoration:none;display:block;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Monetization &bull; 5 min read</div>
+            <h2 style="font-size:1.3rem;margin-bottom:10px;color:var(--text-primary);">Monetizing Free Tools Without Dark Patterns: Lessons From AdSense &amp; AdMob</h2>
+            <p style="color:var(--text-secondary);line-height:1.7;">Ads should break down paywalls and keep free software alive&mdash;not interrupt the user's main task with popups on every click.</p>
+          </a>
+
+          <a href="native-android-vs-web-apps.html" class="card" style="padding:26px 28px;text-decoration:none;display:block;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Architecture &bull; 5 min read</div>
+            <h2 style="font-size:1.3rem;margin-bottom:10px;color:var(--text-primary);">Native Android vs. Client-Side Web Apps: How I Decide Where a Tool Belongs</h2>
+            <p style="color:var(--text-secondary);line-height:1.7;">When a problem needs hardware access like sensors or APK management, it belongs on Android. When it needs instant zero-install access, it belongs in the browser.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+    <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="nav-logo">
+          <div class="nav-logo-badge">
+            <img src="../assets/favicon.png" alt="TheSoftMax Logo" class="nav-logo-img">
+          </div>
+          <span class="nav-logo-text">The<span>SoftMax</span></span>
+        </a>
+        <p>&copy; <span id="year">2026</span> TheSoftMax. All rights reserved.</p>
+        <div class="made-in-india">Made with <span class="heart">&#10084;</span> in India</div>
+      </div>
+
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="../software.html">All Software</a></li>
+            <li><a href="https://apk-extract.thesoftmax.com/" target="_blank" rel="noopener noreferrer">APK Extractor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About Us</a></li>
+            <li><a href="./">Blog</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="mailto:contact@thesoftmax.com">Email Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <ul>
+            <li><a href="../terms.html">Terms of Service</a></li>
+            <li><a href="../privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
