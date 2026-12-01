@@ -1,7 +1,4 @@
-User-agent: *
-Allow: /
-
-User-agent: Mediapartners-Google
+﻿User-agent: *
 Allow: /
 
 Sitemap: https://thesoftmax.com/sitemap.xml
