@@ -1,67 +1,27 @@
 # TheSoftmax.com
 
-Welcome to **TheSoftmax.com**, the website contains a **Minimal Music Player** – A clean, minimal, and modern **web-based music player** that plays audio across **Hindi, English, and regional languages** — capturing a wide spectrum of **moods and emotions**. Built for those who love music without distractions.
+### How to find more tools for the website:
+Google Ads, Media.net, Ezoic, Monetag: only one at a time.
+Advertise the website on the reddit
+make sure it work on mobile also (The frontend form should be modern and 100% mobile-responsive).
+wait for 1 month before applying
+Search for new tool using clearserp.com
 
-## 🌟 Features of Music Player
+### How to solve google adsense approval issue:
+add /blog with 10 to 20 real blogs with value in it (what is the information in it that is not available on internet like real experiance, original examples, your own data, a clear point of view.) with Long Tail Keywords for the tools from https://ahrefs.com/keyword-generator or search on google like how to photo editor ...... and wait it to fill. and people also search and people also ask for on goolge. make list of 20 blogs and write blong on it. Always use ai to write detailed prompt first and read it to refine it. then ask the agent to build it.
+Home page with 1000 to 2000 contents example: https://realonlineruler.com/
 
-- 🎶 **Multi-language tracks** – Hindi, English, and more  
-- 💫 **Emotion-based variety** – love, energy, calm, and more  
-- 🎧 **No visuals, just sound** – low data usage  
-- 🌓 **Dark mode only** – clean, night-friendly interface  
-- ⏯️ **Core music controls** – Play, Pause, Next, Previous  
-- 🔀 **Shuffle & 🔁 Repeat** – toggle with smart feedback  
-- ⌨️ **Keyboard shortcuts** – control volume & seek without mouse  
-- 🔊 **Volume memory** – remembers your sound preference  
-- ⚡ **Lightweight** – fast, responsive, and clutter-free  
-
-## Further Improvement :
--   rewrite all the functions docstring and data type hint etc. and make it the more moduler the possible.
--   Feedback Analytics Dashboard (Trends, Average Star ratings, comments, Thums up and thums down feedback).
--   Export reports (Daily/Weekly/Post-Event/On-Demand) in Excel, PDF, CSV, or PDF with Graphs/Charts (PNG).
--   google ads integration for revenue.
--   WCAG 2.2 Compliance: Enhanced accessibility for visually impaired users.
-
----
-
-## Custom Domain Setup with Hostinger
-To connect your GitHub Pages website with a custom domain purchased from Hostinger, follow these steps:
-
-### Step 1: Configure DNS in Hostinger
-
-1. Go to your Hostinger account and open the **DNS Zone Editor** for your domain.
-2. Add or edit the following DNS records:
-
-| Type | Name     | Value                         |
-|------|----------|-------------------------------|
-| A    | @        | `185.199.108.153`             |
-| A    | @        | `185.199.109.153`             |
-| A    | @        | `185.199.110.153`             |
-| A    | @        | `185.199.111.153`             |
-| CNAME | www    | `yourusername.github.io`       |
-
-> Replace `yourusername.github.io` with your GitHub Pages username URL.
-
-### Step 2: Add a CNAME File to GitHub
-
-1. Inside your GitHub repository root, create a file named `CNAME`.
-2. Add only your domain name (without `https://`) inside the file, for example:
-
-```text
-thesoftmax.com
-```
-
-3. Commit and push this to your GitHub repo:
-
-```bash
-git add CNAME
-git commit -m "Added custom domain"
-git push
-```
-
-### Step 3: Enable GitHub Pages
-
-1. Go to your GitHub repository > **Settings** > **Pages**.
-2. Under "Custom domain", enter `thesoftmax.com`.
-3. Check the "Enforce HTTPS" option once the domain connects properly.
-
-Your domain should now point to your GitHub Pages website!
+### More tools to add in the website:
+mortgage calculator
+Online Ruler
+make ml and data science tool website. like t-distribution and tables.
+medium blogs the website
+youtube tag(keywords) generator for youtube, twitter etc.
+Websites for tag(keywords) search for SEO
+https://www.isitdownrightnow.com/ (add an vpn link using affliate marking so you can earn from referal)
+name generator
+wheelofnames.com
+calculator
+https://deviceinfo.io/ What is my Screen Size & Resolution?
+https://harry-potter-house-quiz.org/
+https://truesizeofcountires.org/ True size of the Countries like missile.thesoftmax.com
