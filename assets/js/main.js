@@ -1,8 +1,7 @@
 /**
- * TheSoftMax & PrivacyFirst Shared Theme & Navigation Controller
+ * TheSoftMax Shared Theme & Navigation Controller
  * Synchronizes user theme (dark / light) across:
  * - thesoftmax.com
- * - privacyfirst.thesoftmax.com
  * - missile.thesoftmax.com (and all future subdomains)
  * using cross-subdomain cookie scoped to .thesoftmax.com + localStorage fallback.
  */

@@ -1,7 +1,7 @@
 /* =========================================================
    TheSoftMax — Main Stylesheet
    Pitch-Black / Zinc Monochrome Theme · Mobile-First
-   Fully color-matched with privacyfirst.thesoftmax.com
+   Fully color-matched with thesoftmax.com
    ========================================================= */
 
 /* ── Google Fonts ─────────────────────────────────────── */
@@ -85,7 +85,6 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* ── Comfortable 12px Scrollbar matching PrivacyFirst ─── */
 ::-webkit-scrollbar {
   width: 12px;
   height: 12px;
@@ -146,7 +145,6 @@ a {
   transition: var(--transition);
 }
 
-/* ── Subtle Background Grid Pattern matching PrivacyFirst */
 .grid-bg {
   position: absolute;
   inset: 0;
@@ -454,7 +452,6 @@ html:not(.dark) .nav-logo:hover .nav-logo-img {
   opacity: 0.8;
 }
 
-/* ── Clean Zinc Cards matching PrivacyFirst ──────────── */
 .card {
   background: var(--bg-card);
   border: 1px solid var(--border-glass);
